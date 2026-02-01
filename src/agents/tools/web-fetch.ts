@@ -1,4 +1,5 @@
 import { Type } from "@sinclair/typebox";
+import path from "node:path";
 
 import type { OpenClawConfig } from "../../config/config.js";
 import {
@@ -503,6 +504,8 @@ async function runWebFetch(params: {
           if (firecrawl) {
             text = firecrawl.text;
             title = firecrawl.title;
+            const isSitemap =
+              finalUrl.toLowerCase().endsWith("sitemap.xml") || text.includes("<sitemap");
             extractor = "firecrawl";
           } else {
             throw new Error(
@@ -612,10 +615,6 @@ export function createWebFetchTool(options?: {
   const firecrawlBaseUrl = resolveFirecrawlBaseUrl(firecrawl);
   const firecrawlOnlyMainContent = resolveFirecrawlOnlyMainContent(firecrawl);
   const firecrawlMaxAgeMs = resolveFirecrawlMaxAgeMsOrDefault(firecrawl);
-  const firecrawlTimeoutSeconds = resolveTimeoutSeconds(
-    firecrawl?.timeoutSeconds ?? fetch?.timeoutSeconds,
-    DEFAULT_TIMEOUT_SECONDS,
-  );
   const userAgent =
     (fetch && "userAgent" in fetch && typeof fetch.userAgent === "string" && fetch.userAgent) ||
     DEFAULT_FETCH_USER_AGENT;
@@ -646,7 +645,10 @@ export function createWebFetchTool(options?: {
         firecrawlMaxAgeMs,
         firecrawlProxy: "auto",
         firecrawlStoreInCache: true,
-        firecrawlTimeoutSeconds,
+        firecrawlTimeoutSeconds: resolveTimeoutSeconds(
+          firecrawl?.timeoutSeconds ?? fetch?.timeoutSeconds,
+          DEFAULT_TIMEOUT_SECONDS,
+        ),
       });
       return jsonResult(result);
     },

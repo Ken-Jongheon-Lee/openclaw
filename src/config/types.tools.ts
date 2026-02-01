@@ -381,7 +381,6 @@ export type ToolsConfig = {
         /** Whether to keep only main content (default: true). */
         onlyMainContent?: boolean;
         /** Max age (ms) for cached Firecrawl content. */
-        maxAgeMs?: number;
         /** Timeout in seconds for Firecrawl requests. */
         timeoutSeconds?: number;
       };
