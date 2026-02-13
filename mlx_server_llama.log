@@ -1,0 +1,33 @@
+/Users/sonnim/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Calling `python -m mlx_lm.server...` directly is deprecated. Use `mlx_lm.server...` or `python -m mlx_lm server ...` instead.
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 6 files:  17%|█▋        | 1/6 [00:00<00:01,  3.13it/s]Fetching 6 files:  33%|███▎      | 2/6 [02:39<06:14, 93.66s/it]Fetching 6 files: 100%|██████████| 6/6 [02:39<00:00, 26.55s/it]
+/Users/sonnim/Library/Python/3.9/lib/python/site-packages/mlx_lm/server.py:1468: UserWarning: mlx_lm.server is not recommended for production as it only implements basic security checks.
+  warnings.warn(
+2026-02-09 07:24:46,422 - INFO - Starting httpd at 127.0.0.1 on port 8080...
+127.0.0.1 - - [09/Feb/2026 07:31:28] "POST /v1/chat/completions HTTP/1.1" 200 -
+2026-02-09 07:31:31,594 - INFO - Prompt processing progress: 2048/23870
+2026-02-09 07:31:34,266 - INFO - Prompt processing progress: 4096/23870
+2026-02-09 07:31:37,212 - INFO - Prompt processing progress: 6144/23870
+2026-02-09 07:31:40,399 - INFO - Prompt processing progress: 8192/23870
+2026-02-09 07:31:43,882 - INFO - Prompt processing progress: 10240/23870
+2026-02-09 07:31:47,700 - INFO - Prompt processing progress: 12288/23870
+2026-02-09 07:31:51,828 - INFO - Prompt processing progress: 14336/23870
+2026-02-09 07:31:56,246 - INFO - Prompt processing progress: 16384/23870
+2026-02-09 07:32:00,994 - INFO - Prompt processing progress: 18432/23870
+2026-02-09 07:32:06,141 - INFO - Prompt processing progress: 20480/23870
+2026-02-09 07:32:11,552 - INFO - Prompt processing progress: 22528/23870
+2026-02-09 07:32:15,351 - INFO - Prompt processing progress: 23869/23870
+127.0.0.1 - - [09/Feb/2026 07:32:24] "POST /v1/chat/completions HTTP/1.1" 200 -
+2026-02-09 07:32:28,161 - INFO - Prompt processing progress: 2048/18633
+2026-02-09 07:32:31,614 - INFO - Prompt processing progress: 4096/18633
+2026-02-09 07:32:35,339 - INFO - Prompt processing progress: 6144/18633
+2026-02-09 07:32:39,376 - INFO - Prompt processing progress: 8192/18633
+2026-02-09 07:32:43,893 - INFO - Prompt processing progress: 10240/18633
+2026-02-09 07:32:48,741 - INFO - Prompt processing progress: 12288/18633
+2026-02-09 07:32:53,748 - INFO - Prompt processing progress: 14336/18633
+2026-02-09 07:32:59,232 - INFO - Prompt processing progress: 16384/18633
+2026-02-09 07:33:04,845 - INFO - Prompt processing progress: 18432/18633
+2026-02-09 07:33:05,524 - INFO - Prompt processing progress: 18632/18633
+/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/resource_tracker.py:216: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

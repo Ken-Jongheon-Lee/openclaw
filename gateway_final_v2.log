@@ -1,0 +1,29 @@
+2026-02-08T12:09:44.835Z No Ollama models found on local instance
+2026-02-08T12:09:44.837Z No Ollama models found on local instance
+[90m2026-02-08T12:09:45.094Z[39m [36m[gateway][39m [36mforce: killed pid 4097 (node) on port 18789[39m
+[90m2026-02-08T12:09:45.095Z[39m [36m[gateway][39m [36mforce: waited 200ms for port 18789 to free[39m
+[90m2026-02-08T12:09:45.106Z[39m [35m[canvas][39m [36mhost mounted at http://127.0.0.1:18789/__openclaw__/canvas/ (root /Users/sonnim/.openclaw/canvas)[39m
+[90m2026-02-08T12:09:45.147Z[39m [36m[heartbeat][39m [36mstarted[39m
+[90m2026-02-08T12:09:45.149Z[39m [36m[gateway][39m [36magent model: mlx/mlx-community/Qwen3-14B-4bit[39m
+[90m2026-02-08T12:09:45.150Z[39m [36m[gateway][39m [36mlistening on ws://127.0.0.1:18789 (PID 5285)[39m
+[90m2026-02-08T12:09:45.150Z[39m [36m[gateway][39m [36mlistening on ws://[::1]:18789[39m
+[90m2026-02-08T12:09:45.151Z[39m [36m[gateway][39m [36mlog file: /tmp/openclaw/openclaw-2026-02-08.log[39m
+[90m2026-02-08T12:09:45.161Z[39m [35m[browser/service][39m [36mBrowser control service ready (profiles=2)[39m
+2026-02-08T12:09:45.171Z Registered hook: boot-md -> gateway:startup
+2026-02-08T12:09:45.172Z Registered hook: command-logger -> command
+2026-02-08T12:09:45.173Z Registered hook: session-memory -> command:new
+[90m2026-02-08T12:09:45.174Z[39m [33m[hooks][39m [36mloaded 3 internal hook handlers[39m
+[90m2026-02-08T12:09:45.814Z[39m [36m[ws][39m [36mwebchat connected conn=fbbfdab9-6471-4f91-a077-849e7c7ad597 remote=127.0.0.1 client=openclaw-control-ui webchat vdev[39m
+2026-02-08T12:09:45.821Z No Ollama models found on local instance
+[90m2026-02-08T12:09:45.833Z[39m [36m[ws][39m [36mwebchat connected conn=d14a2a31-af46-4cab-9372-5b1604b8053b remote=127.0.0.1 client=openclaw-control-ui webchat vdev[39m
+[90m2026-02-08T12:09:47.682Z[39m [34m[telegram][39m [36m[default] starting provider[39m
+[90m2026-02-08T12:09:47.686Z[39m [34m[telegram][39m [36mautoSelectFamily=false (default-node22)[39m
+2026-02-08T12:10:13.336Z No Ollama models found on local instance
+2026-02-08T12:13:19.360Z Failed to discover Ollama models: TypeError: fetch failed
+[90m2026-02-08T12:13:45.316Z[39m [36m[ws][39m [36m⇄ res ✓ node.list 114ms conn=d14a2a31…053b id=9a8adb17…5457[39m
+[90m2026-02-08T12:14:56.864Z[39m [36m[ws][39m [36m⇄ res ✓ chat.history 104ms conn=fbbfdab9…d597 id=5bbfce16…d961[39m
+2026-02-08T12:16:30.575Z Failed to discover Ollama models: TypeError: fetch failed
+[90m2026-02-08T12:18:01.301Z[39m [36m[ws][39m [36m⇄ res ✓ node.list 123ms conn=d14a2a31…053b id=59402b54…62fc[39m
+[90m2026-02-08T12:18:21.025Z[39m [36m[ws][39m [36m⇄ res ✓ node.list 76ms conn=d14a2a31…053b id=348aa2ad…0af6[39m
+[90m2026-02-08T12:18:21.968Z[39m [36m[ws][39m [36m⇄ res ✓ chat.history 363ms conn=d14a2a31…053b id=f201fda5…8fda[39m
+[90m2026-02-08T12:18:22.752Z[39m [36m[ws][39m [36m⇄ res ✓ node.list 775ms conn=fbbfdab9…d597 id=21d285f1…d281[39m

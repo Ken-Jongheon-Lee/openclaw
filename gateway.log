@@ -1,0 +1,27 @@
+
+> openclaw@2026.1.30 openclaw /Users/sonnim/Documents/GitHub/kens-bot
+> node scripts/run-node.mjs gateway --force
+
+[90m2026-02-08T10:53:07.850Z[39m [36m[gateway][39m [36mforce: killed pid 79431 (node) on port 18789[39m
+[90m2026-02-08T10:53:07.850Z[39m [36m[gateway][39m [36mforce: waited 200ms for port 18789 to free[39m
+[90m2026-02-08T10:53:07.862Z[39m [35m[canvas][39m [36mhost mounted at http://127.0.0.1:18789/__openclaw__/canvas/ (root /Users/sonnim/.openclaw/canvas)[39m
+[90m2026-02-08T10:53:07.897Z[39m [36m[heartbeat][39m [36mstarted[39m
+[90m2026-02-08T10:53:07.899Z[39m [36m[gateway][39m [36magent model: mlx/qwen3-14b[39m
+[90m2026-02-08T10:53:07.899Z[39m [36m[gateway][39m [36mlistening on ws://127.0.0.1:18789 (PID 79820)[39m
+[90m2026-02-08T10:53:07.900Z[39m [36m[gateway][39m [36mlistening on ws://[::1]:18789[39m
+[90m2026-02-08T10:53:07.900Z[39m [36m[gateway][39m [36mlog file: /tmp/openclaw/openclaw-2026-02-08.log[39m
+[90m2026-02-08T10:53:07.911Z[39m [35m[browser/service][39m [36mBrowser control service ready (profiles=2)[39m
+2026-02-08T10:53:07.921Z Registered hook: boot-md -> gateway:startup
+2026-02-08T10:53:07.922Z Registered hook: command-logger -> command
+2026-02-08T10:53:07.923Z Registered hook: session-memory -> command:new
+[90m2026-02-08T10:53:07.924Z[39m [33m[hooks][39m [36mloaded 3 internal hook handlers[39m
+[90m2026-02-08T10:53:08.572Z[39m [36m[ws][39m [36mwebchat connected conn=9ac9ec11-1327-4b91-8f89-4ef21ffa8d5d remote=127.0.0.1 client=openclaw-control-ui webchat vdev[39m
+[90m2026-02-08T10:53:09.148Z[39m [34m[telegram][39m [36m[default] starting provider (@kenlees_bot)[39m
+[90m2026-02-08T10:53:09.152Z[39m [34m[telegram][39m [36mautoSelectFamily=false (default-node22)[39m
+[90m2026-02-08T10:53:24.952Z[39m [31m[diagnostic][39m [31mlane task error: lane=main durationMs=14 error="Error: No API key found for provider "mlx". Auth store: /Users/sonnim/.openclaw/agents/main/agent/auth-profiles.json (agentDir: /Users/sonnim/.openclaw/agents/main/agent). Configure auth for this agent (openclaw agents add <id>) or copy auth-profiles.json from the main agentDir."[39m
+[90m2026-02-08T10:53:24.953Z[39m [31m[diagnostic][39m [31mlane task error: lane=session:agent:main:main durationMs=15 error="Error: No API key found for provider "mlx". Auth store: /Users/sonnim/.openclaw/agents/main/agent/auth-profiles.json (agentDir: /Users/sonnim/.openclaw/agents/main/agent). Configure auth for this agent (openclaw agents add <id>) or copy auth-profiles.json from the main agentDir."[39m
+2026-02-08T10:53:24.954Z Embedded agent failed before reply: No API key found for provider "mlx". Auth store: /Users/sonnim/.openclaw/agents/main/agent/auth-profiles.json (agentDir: /Users/sonnim/.openclaw/agents/main/agent). Configure auth for this agent (openclaw agents add <id>) or copy auth-profiles.json from the main agentDir.
+[90m2026-02-08T10:55:06.343Z[39m [36m[ws][39m [36mwebchat connected conn=038ea8e4-7eca-477b-afae-6bb9d9160885 remote=127.0.0.1 client=openclaw-control-ui webchat vdev[39m
+[90m2026-02-08T10:55:13.804Z[39m [31m[diagnostic][39m [31mlane task error: lane=main durationMs=12 error="Error: No API key found for provider "mlx". Auth store: /Users/sonnim/.openclaw/agents/main/agent/auth-profiles.json (agentDir: /Users/sonnim/.openclaw/agents/main/agent). Configure auth for this agent (openclaw agents add <id>) or copy auth-profiles.json from the main agentDir."[39m
+[90m2026-02-08T10:55:13.804Z[39m [31m[diagnostic][39m [31mlane task error: lane=session:agent:main:main durationMs=14 error="Error: No API key found for provider "mlx". Auth store: /Users/sonnim/.openclaw/agents/main/agent/auth-profiles.json (agentDir: /Users/sonnim/.openclaw/agents/main/agent). Configure auth for this agent (openclaw agents add <id>) or copy auth-profiles.json from the main agentDir."[39m
+2026-02-08T10:55:13.806Z Embedded agent failed before reply: No API key found for provider "mlx". Auth store: /Users/sonnim/.openclaw/agents/main/agent/auth-profiles.json (agentDir: /Users/sonnim/.openclaw/agents/main/agent). Configure auth for this agent (openclaw agents add <id>) or copy auth-profiles.json from the main agentDir.

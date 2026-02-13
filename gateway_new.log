@@ -1,0 +1,37 @@
+
+> openclaw@2026.1.30 gateway:watch /Users/sonnim/Documents/GitHub/kens-bot
+> node scripts/watch-node.mjs gateway --force --force
+
+build starting at 09:04:47 PM
+build finished in 0.686s
+[90m2026-02-08T12:04:50.369Z[39m [36m[gateway][39m [36mforce: no listeners on port 18789[39m
+2026-02-08T12:04:50.382Z No Ollama models found on local instance
+2026-02-08T12:04:50.384Z No Ollama models found on local instance
+[90m2026-02-08T12:04:50.424Z[39m [35m[canvas][39m [36mhost mounted at http://127.0.0.1:18789/__openclaw__/canvas/ (root /Users/sonnim/.openclaw/canvas)[39m
+[90m2026-02-08T12:04:50.496Z[39m [36m[heartbeat][39m [36mstarted[39m
+[90m2026-02-08T12:04:50.499Z[39m [36m[gateway][39m [36magent model: mlx/qwen3-14b[39m
+[90m2026-02-08T12:04:50.504Z[39m [36m[gateway][39m [36mlistening on ws://127.0.0.1:18789 (PID 1602)[39m
+[90m2026-02-08T12:04:50.505Z[39m [36m[gateway][39m [36mlistening on ws://[::1]:18789[39m
+[90m2026-02-08T12:04:50.506Z[39m [36m[gateway][39m [36mlog file: /tmp/openclaw/openclaw-2026-02-08.log[39m
+[90m2026-02-08T12:04:50.550Z[39m [35m[browser/service][39m [36mBrowser control service ready (profiles=2)[39m
+2026-02-08T12:04:50.568Z Registered hook: boot-md -> gateway:startup
+2026-02-08T12:04:50.570Z Registered hook: command-logger -> command
+2026-02-08T12:04:50.573Z Registered hook: session-memory -> command:new
+[90m2026-02-08T12:04:50.574Z[39m [33m[hooks][39m [36mloaded 3 internal hook handlers[39m
+[90m2026-02-08T12:04:51.640Z[39m [36m[ws][39m [36mwebchat connected conn=15422515-fb29-48e8-a1a6-2c7c6aa03b25 remote=127.0.0.1 client=openclaw-control-ui webchat vdev[39m
+2026-02-08T12:04:51.648Z No Ollama models found on local instance
+[90m2026-02-08T12:04:53.082Z[39m [34m[telegram][39m [36m[default] starting provider[39m
+[90m2026-02-08T12:04:53.085Z[39m [34m[telegram][39m [36mautoSelectFamily=false (default-node22)[39m
+[90m2026-02-08T12:04:55.864Z[39m [36m[ws][39m [36mwebchat connected conn=aff409b0-2a75-44df-a857-8a382dce0c24 remote=127.0.0.1 client=openclaw-control-ui webchat vdev[39m
+2026-02-08T12:05:29.582Z No Ollama models found on local instance
+[90m2026-02-08T12:06:51.454Z[39m [34m[reload][39m [36mconfig change detected; evaluating reload (models.providers.mlx.baseUrl, models.providers.mlx.models, agents.defaults.compaction)[39m
+[90m2026-02-08T12:06:51.455Z[39m [34m[reload][39m [36mconfig change applied (dynamic reads: models.providers.mlx.baseUrl, models.providers.mlx.models, agents.defaults.compaction)[39m
+[90m2026-02-08T12:06:57.311Z[39m [36m[gateway][39m [36msignal SIGTERM received[39m
+[90m2026-02-08T12:06:57.311Z[39m [36m[gateway][39m [36mreceived SIGTERM; shutting down[39m
+[90m2026-02-08T12:06:57.319Z[39m [34m[gmail-watcher][39m [36mgmail watcher stopped[39m
+2026-02-08T12:06:57.535Z [openclaw] Suppressed AbortError: AbortError: This operation was aborted
+    at node:internal/deps/undici/undici:15422:13
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+[90m2026-02-08T12:06:57.539Z[39m [36m[ws][39m [36mwebchat disconnected code=1012 reason=service restart conn=15422515-fb29-48e8-a1a6-2c7c6aa03b25[39m
+[90m2026-02-08T12:06:57.540Z[39m [36m[ws][39m [36mwebchat disconnected code=1012 reason=service restart conn=aff409b0-2a75-44df-a857-8a382dce0c24[39m
+Completed running 'openclaw.mjs gateway --force --force'. Waiting for file changes before restarting...

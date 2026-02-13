@@ -1,0 +1,76 @@
+2026-02-08T12:06:57.342Z No Ollama models found on local instance
+2026-02-08T12:06:57.345Z No Ollama models found on local instance
+[90m2026-02-08T12:06:57.600Z[39m [36m[gateway][39m [36mforce: killed pid 1602 (node) on port 18789[39m
+[90m2026-02-08T12:06:57.600Z[39m [36m[gateway][39m [36mforce: waited 200ms for port 18789 to free[39m
+[90m2026-02-08T12:06:57.611Z[39m [35m[canvas][39m [36mhost mounted at http://127.0.0.1:18789/__openclaw__/canvas/ (root /Users/sonnim/.openclaw/canvas)[39m
+2026-02-08T12:06:57.650Z bonjour: starting (hostname=openclaw, instance="MacBook Pro (OpenClaw)", gatewayPort=18789, minimal=true)
+[90m2026-02-08T12:06:57.656Z[39m [36m[heartbeat][39m [36mstarted[39m
+[90m2026-02-08T12:06:57.657Z[39m [36m[gateway][39m [36magent model: mlx/qwen3-14b[39m
+[90m2026-02-08T12:06:57.658Z[39m [36m[gateway][39m [36mlistening on ws://127.0.0.1:18789 (PID 3228)[39m
+[90m2026-02-08T12:06:57.658Z[39m [36m[gateway][39m [36mlistening on ws://[::1]:18789[39m
+[90m2026-02-08T12:06:57.659Z[39m [36m[gateway][39m [36mlog file: /tmp/openclaw/openclaw-2026-02-08.log[39m
+[90m2026-02-08T12:06:57.668Z[39m [35m[browser/service][39m [36mBrowser control service ready (profiles=2)[39m
+2026-02-08T12:06:57.678Z Registered hook: boot-md -> gateway:startup
+2026-02-08T12:06:57.679Z Registered hook: command-logger -> command
+2026-02-08T12:06:57.680Z Registered hook: session-memory -> command:new
+[90m2026-02-08T12:06:57.681Z[39m [33m[hooks][39m [36mloaded 3 internal hook handlers[39m
+[90m2026-02-08T12:06:58.349Z[39m [36m[ws][39m [36m← open remoteAddr=127.0.0.1 conn=634cafa6…a79f[39m
+[90m2026-02-08T12:06:58.356Z[39m [36m[ws][39m [36m← open remoteAddr=127.0.0.1 conn=3c18ba44…a336[39m
+[90m2026-02-08T12:06:58.358Z[39m [36m[ws][39m [36m← connect client=openclaw-control-ui version=dev mode=webchat clientId=openclaw-control-ui platform=MacIntel auth=device-token conn=634cafa6…a79f[39m
+[90m2026-02-08T12:06:58.359Z[39m [36m[ws][39m [36mwebchat connected conn=634cafa6-1aaa-4af4-af27-0e139859a79f remote=127.0.0.1 client=openclaw-control-ui webchat vdev[39m
+[90m2026-02-08T12:06:58.360Z[39m [36m[ws][39m [36m→ hello-ok methods=80 events=18 presence=2 stateVersion=2[39m
+[90m2026-02-08T12:06:58.362Z[39m [36m[ws][39m [36m⇄ res ✓ agent.identity.get 2ms id=f9828a7b…b016[39m
+[90m2026-02-08T12:06:58.363Z[39m [36m[ws][39m [36m⇄ res ✓ agents.list 1ms id=0fe56f57…666f[39m
+[90m2026-02-08T12:06:58.368Z[39m [36m[ws][39m [36m⇄ res ✓ sessions.list 1ms id=d3794348…39f5[39m
+2026-02-08T12:06:58.369Z No Ollama models found on local instance
+[90m2026-02-08T12:06:58.372Z[39m [36m[ws][39m [36m⇄ res ✓ node.list 8ms id=5c6c2d63…e844[39m
+[90m2026-02-08T12:06:58.373Z[39m [36m[ws][39m [36m⇄ res ✓ device.pair.list 9ms id=eb46ef98…abf4[39m
+[90m2026-02-08T12:06:58.382Z[39m [36m[ws][39m [36m⇄ res ✓ chat.history 19ms id=9544036e…883b[39m
+[90m2026-02-08T12:06:58.384Z[39m [36m[ws][39m [36m← connect client=openclaw-control-ui version=dev mode=webchat clientId=openclaw-control-ui platform=MacIntel auth=device-token conn=3c18ba44…a336[39m
+[90m2026-02-08T12:06:58.385Z[39m [36m[ws][39m [36mwebchat connected conn=3c18ba44-3398-44f0-aed6-b954b081a336 remote=127.0.0.1 client=openclaw-control-ui webchat vdev[39m
+[90m2026-02-08T12:06:58.385Z[39m [36m[ws][39m [36m→ hello-ok methods=80 events=18 presence=2 stateVersion=3[39m
+[90m2026-02-08T12:06:58.387Z[39m [36m[ws][39m [36m⇄ res ✓ agent.identity.get 0ms id=2f152089…9b5c[39m
+[90m2026-02-08T12:06:58.388Z[39m [36m[ws][39m [36m⇄ res ✓ agents.list 0ms id=c18d1279…5579[39m
+[90m2026-02-08T12:06:58.389Z[39m [36m[ws][39m [36m⇄ res ✓ sessions.list 0ms id=32626737…faea[39m
+[90m2026-02-08T12:06:58.390Z[39m [36m[ws][39m [36m⇄ res ✓ chat.history 2ms id=8a740dea…e4a7[39m
+[90m2026-02-08T12:06:58.391Z[39m [36m[ws][39m [36m⇄ res ✓ device.pair.list 3ms id=80e74b51…85aa[39m
+[90m2026-02-08T12:06:58.392Z[39m [36m[ws][39m [36m⇄ res ✓ node.list 3ms id=d14a5eac…b579[39m
+[90m2026-02-08T12:07:00.125Z[39m [36m[ws][39m [36m⇄ res ✓ node.list 1ms id=d8c5e129…40bd[39m
+[90m2026-02-08T12:07:01.336Z[39m [34m[telegram][39m [36m[default] starting provider (@kenlees_bot)[39m
+[90m2026-02-08T12:07:01.338Z[39m [34m[telegram][39m [36mautoSelectFamily=false (default-node22)[39m
+[90m2026-02-08T12:07:01.374Z[39m [36m[skills][39m [90mSanitized skill command name "skill-creator" to "/skill_creator".[39m
+[90m2026-02-08T12:07:01.495Z[39m [36m[ws][39m [36m→ event health seq=1 clients=2 presenceVersion=3 healthVersion=2[39m
+[90m2026-02-08T12:07:01.529Z[39m [36m[ws][39m [36m⇄ res ✓ node.list 0ms conn=634cafa6…a79f id=b990f165…8940[39m
+[90m2026-02-08T12:07:05.124Z[39m [36m[ws][39m [36m⇄ res ✓ node.list 1ms conn=3c18ba44…a336 id=8d75f783…b891[39m
+[90m2026-02-08T12:07:06.534Z[39m [36m[ws][39m [36m⇄ res ✓ node.list 1ms conn=634cafa6…a79f id=c1cc23ce…627f[39m
+[90m2026-02-08T12:07:10.165Z[39m [36m[ws][39m [36m⇄ res ✓ node.list 1ms conn=3c18ba44…a336 id=b40fae7f…71b7[39m
+[90m2026-02-08T12:07:11.536Z[39m [36m[ws][39m [36m⇄ res ✓ node.list 0ms conn=634cafa6…a79f id=d9c61752…01af[39m
+[90m2026-02-08T12:07:15.133Z[39m [36m[ws][39m [36m⇄ res ✓ node.list 3ms conn=3c18ba44…a336 id=fa50bc9a…ba77[39m
+[90m2026-02-08T12:07:16.549Z[39m [36m[ws][39m [36m⇄ res ✓ node.list 7ms conn=634cafa6…a79f id=ae187a87…cff4[39m
+[90m2026-02-08T12:07:20.128Z[39m [36m[ws][39m [36m⇄ res ✓ node.list 2ms conn=3c18ba44…a336 id=68db4a03…1667[39m
+[90m2026-02-08T12:07:21.540Z[39m [36m[ws][39m [36m⇄ res ✓ node.list 1ms conn=634cafa6…a79f id=872c6fd1…4fb4[39m
+[90m2026-02-08T12:07:25.124Z[39m [36m[ws][39m [36m⇄ res ✓ node.list 1ms conn=3c18ba44…a336 id=dcfc44c9…3f87[39m
+[90m2026-02-08T12:07:26.533Z[39m [36m[ws][39m [36m⇄ res ✓ node.list 0ms conn=634cafa6…a79f id=7e270324…14d7[39m
+[90m2026-02-08T12:07:27.657Z[39m [36m[ws][39m [36m→ event tick seq=2 clients=2 dropIfSlow=true[39m
+[90m2026-02-08T12:07:30.126Z[39m [36m[ws][39m [36m⇄ res ✓ node.list 0ms conn=3c18ba44…a336 id=5dca5b4c…0196[39m
+[90m2026-02-08T12:07:31.534Z[39m [36m[ws][39m [36m⇄ res ✓ node.list 0ms conn=634cafa6…a79f id=55cb9ae0…7d62[39m
+[90m2026-02-08T12:07:35.124Z[39m [36m[ws][39m [36m⇄ res ✓ node.list 0ms conn=3c18ba44…a336 id=90b4f307…0a6e[39m
+[90m2026-02-08T12:07:36.534Z[39m [36m[ws][39m [36m⇄ res ✓ node.list 0ms conn=634cafa6…a79f id=5cae98ef…97d1[39m
+[90m2026-02-08T12:07:40.125Z[39m [36m[ws][39m [36m⇄ res ✓ node.list 0ms conn=3c18ba44…a336 id=f9930ee4…9659[39m
+[90m2026-02-08T12:07:40.561Z[39m [34m[reload][39m [36mconfig change detected; evaluating reload (models.providers.mlx.models, agents.defaults.compaction)[39m
+[90m2026-02-08T12:07:40.563Z[39m [34m[reload][39m [36mconfig change applied (dynamic reads: models.providers.mlx.models, agents.defaults.compaction)[39m
+[90m2026-02-08T12:07:41.533Z[39m [36m[ws][39m [36m⇄ res ✓ node.list 0ms conn=634cafa6…a79f id=3e223350…16f8[39m
+[90m2026-02-08T12:07:45.128Z[39m [36m[ws][39m [36m⇄ res ✓ node.list 1ms conn=3c18ba44…a336 id=9f2f0c40…b611[39m
+[90m2026-02-08T12:07:45.711Z[39m [36m[gateway][39m [36msignal SIGTERM received[39m
+[90m2026-02-08T12:07:45.712Z[39m [36m[gateway][39m [36mreceived SIGTERM; shutting down[39m
+[90m2026-02-08T12:07:45.720Z[39m [34m[gmail-watcher][39m [36mgmail watcher stopped[39m
+[90m2026-02-08T12:07:45.721Z[39m [36m[ws][39m [36m→ event shutdown seq=3 clients=2[39m
+2026-02-08T12:07:46.068Z [openclaw] Suppressed AbortError: AbortError: This operation was aborted
+    at node:internal/deps/undici/undici:15422:13
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+[90m2026-02-08T12:07:46.071Z[39m [36m[ws][39m [36mwebchat disconnected code=1012 reason=service restart conn=3c18ba44-3398-44f0-aed6-b954b081a336[39m
+[90m2026-02-08T12:07:46.072Z[39m [36m[ws][39m [36m→ event presence seq=4 clients=0 dropIfSlow=true presenceVersion=4 healthVersion=2[39m
+[90m2026-02-08T12:07:46.072Z[39m [36m[ws][39m [36m→ close code=1012 reason=service restart durationMs=47715 handshake=connected lastFrameType=req lastFrameMethod=node.list lastFrameId=9f2f0c40-dfa8-46b1-8dad-677169bbb611[39m
+[90m2026-02-08T12:07:46.073Z[39m [36m[ws][39m [36mwebchat disconnected code=1012 reason=service restart conn=634cafa6-1aaa-4af4-af27-0e139859a79f[39m
+[90m2026-02-08T12:07:46.074Z[39m [36m[ws][39m [36m→ event presence seq=5 clients=0 dropIfSlow=true presenceVersion=5 healthVersion=2[39m
+[90m2026-02-08T12:07:46.074Z[39m [36m[ws][39m [36m→ close code=1012 reason=service restart durationMs=47728 handshake=connected lastFrameType=req lastFrameMethod=node.list lastFrameId=3e223350-87f0-4042-8470-61125afb16f8 conn=634cafa6…a79f[39m

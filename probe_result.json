@@ -1,0 +1,201 @@
+{
+  "configPath": "/Users/sonnim/.openclaw/openclaw.json",
+  "agentDir": "/Users/sonnim/.openclaw/agents/main/agent",
+  "defaultModel": "mlx/qwen3-14b",
+  "resolvedDefault": "mlx/qwen3-14b",
+  "fallbacks": [],
+  "imageModel": null,
+  "imageFallbacks": [],
+  "aliases": {
+    "gemini": "google/gemini-3-pro-preview",
+    "qwen3-14b": "mlx/qwen3-14b"
+  },
+  "allowed": [
+    "openai-codex/gpt-5.1",
+    "google/gemini-3-pro-preview",
+    "mlx/qwen3-14b"
+  ],
+  "auth": {
+    "storePath": "/Users/sonnim/.openclaw/agents/main/agent/auth-profiles.json",
+    "shellEnvFallback": {
+      "enabled": false,
+      "appliedKeys": []
+    },
+    "providersWithOAuth": [
+      "openai-codex (1)"
+    ],
+    "missingProvidersInUse": [],
+    "providers": [
+      {
+        "provider": "google",
+        "effective": {
+          "kind": "profiles",
+          "detail": "~/.openclaw/agents/main/agent/auth-profiles.json"
+        },
+        "profiles": {
+          "count": 1,
+          "oauth": 0,
+          "token": 0,
+          "apiKey": 1,
+          "labels": [
+            "google:default=AIzaSyBZ...2DPVzLto"
+          ]
+        },
+        "env": {
+          "value": "AIzaSyDC...8OPcp06c",
+          "source": "env: GEMINI_API_KEY"
+        }
+      },
+      {
+        "provider": "mlx",
+        "effective": {
+          "kind": "profiles",
+          "detail": "~/.openclaw/agents/main/agent/auth-profiles.json"
+        },
+        "profiles": {
+          "count": 1,
+          "oauth": 0,
+          "token": 0,
+          "apiKey": 1,
+          "labels": [
+            "mlx:default=mlx-local"
+          ]
+        }
+      },
+      {
+        "provider": "ollama",
+        "effective": {
+          "kind": "profiles",
+          "detail": "~/.openclaw/agents/main/agent/auth-profiles.json"
+        },
+        "profiles": {
+          "count": 1,
+          "oauth": 0,
+          "token": 0,
+          "apiKey": 1,
+          "labels": [
+            "ollama:default=ollama-local"
+          ]
+        }
+      },
+      {
+        "provider": "openai-codex",
+        "effective": {
+          "kind": "profiles",
+          "detail": "~/.openclaw/agents/main/agent/auth-profiles.json"
+        },
+        "profiles": {
+          "count": 1,
+          "oauth": 1,
+          "token": 0,
+          "apiKey": 0,
+          "labels": [
+            "openai-codex:default=OAuth"
+          ]
+        }
+      }
+    ],
+    "unusableProfiles": [],
+    "oauth": {
+      "warnAfterMs": 86400000,
+      "profiles": [
+        {
+          "profileId": "google:default",
+          "provider": "google",
+          "type": "api_key",
+          "status": "static",
+          "source": "store",
+          "label": "google:default"
+        },
+        {
+          "profileId": "mlx:default",
+          "provider": "mlx",
+          "type": "api_key",
+          "status": "static",
+          "source": "store",
+          "label": "mlx:default"
+        },
+        {
+          "profileId": "ollama:default",
+          "provider": "ollama",
+          "type": "api_key",
+          "status": "static",
+          "source": "store",
+          "label": "ollama:default"
+        },
+        {
+          "profileId": "openai-codex:default",
+          "provider": "openai-codex",
+          "type": "oauth",
+          "status": "ok",
+          "expiresAt": 1770794488163,
+          "remainingMs": 242175819,
+          "source": "store",
+          "label": "openai-codex:default"
+        }
+      ],
+      "providers": [
+        {
+          "provider": "google",
+          "status": "static",
+          "profiles": [
+            {
+              "profileId": "google:default",
+              "provider": "google",
+              "type": "api_key",
+              "status": "static",
+              "source": "store",
+              "label": "google:default"
+            }
+          ]
+        },
+        {
+          "provider": "mlx",
+          "status": "static",
+          "profiles": [
+            {
+              "profileId": "mlx:default",
+              "provider": "mlx",
+              "type": "api_key",
+              "status": "static",
+              "source": "store",
+              "label": "mlx:default"
+            }
+          ]
+        },
+        {
+          "provider": "ollama",
+          "status": "static",
+          "profiles": [
+            {
+              "profileId": "ollama:default",
+              "provider": "ollama",
+              "type": "api_key",
+              "status": "static",
+              "source": "store",
+              "label": "ollama:default"
+            }
+          ]
+        },
+        {
+          "provider": "openai-codex",
+          "status": "ok",
+          "profiles": [
+            {
+              "profileId": "openai-codex:default",
+              "provider": "openai-codex",
+              "type": "oauth",
+              "status": "ok",
+              "expiresAt": 1770794488163,
+              "remainingMs": 242175819,
+              "source": "store",
+              "label": "openai-codex:default"
+            }
+          ],
+          "expiresAt": 1770794488163,
+          "remainingMs": 242175819
+        }
+      ]
+    }
+  }
+}
